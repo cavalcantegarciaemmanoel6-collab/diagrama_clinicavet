@@ -1,0 +1,479 @@
+{
+	"version": 1,
+	"pages": [
+		{
+			"id": "p1",
+			"name": "Fluxograma",
+			"shapes": [
+				{
+					"id": "smx9atunk2vpg",
+					"kind": "terminal",
+					"w": 140,
+					"h": 50,
+					"text": "Início",
+					"fill": "#E3F6E8",
+					"stroke": "#2F855A",
+					"x": 120,
+					"y": -10
+				},
+				{
+					"id": "smx9atzdd23g5",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Abrir Tela de login",
+					"fill": "#EDF2F7",
+					"stroke": "#2D3748",
+					"x": 115,
+					"y": 80
+				},
+				{
+					"id": "smx9axpud4s9o",
+					"kind": "io",
+					"w": 160,
+					"h": 70,
+					"text": "Informar usuário e senha",
+					"fill": "#F1E9FB",
+					"stroke": "#6B46C1",
+					"x": 110,
+					"y": 200
+				},
+				{
+					"id": "smx9ayhffcr8j",
+					"kind": "decision",
+					"w": 150,
+					"h": 100,
+					"text": "Credenciais válidas",
+					"fill": "#FFF6DB",
+					"stroke": "#B7791F",
+					"x": 115,
+					"y": 310
+				},
+				{
+					"id": "smx9az901tq4r",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Exibir mensagem de erro",
+					"fill": "#FFF5F5",
+					"stroke": "#C53030",
+					"x": 420,
+					"y": 325
+				},
+				{
+					"id": "smx9b2x4rzclf",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Abrir painel principal e Exibir usuário autenticado",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 115,
+					"y": 500
+				},
+				{
+					"id": "smx9b4bke5enp",
+					"kind": "decision",
+					"w": 150,
+					"h": 100,
+					"text": "Selecionar funcionalidade",
+					"fill": "#FFF6DB",
+					"stroke": "#B7791F",
+					"x": 115,
+					"y": 630
+				},
+				{
+					"id": "smx9b5o4nrr6f",
+					"kind": "process",
+					"w": 170,
+					"h": 90,
+					"text": "PETS\n- Cadastrar e listar\n- Selecionar tutor existente",
+					"fill": "#E3F6E8",
+					"stroke": "#2F855A",
+					"x": 105,
+					"y": 800
+				},
+				{
+					"id": "smx9b7kbvs49w",
+					"kind": "process",
+					"w": 160,
+					"h": 90,
+					"text": "TUTORES\n- Cadastrar, pesquisar e editar\n- Criptografar CPF",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": -250,
+					"y": 710
+				},
+				{
+					"id": "smx9b9krdhn01",
+					"kind": "process",
+					"w": 170,
+					"h": 100,
+					"text": "AGENDAMENTOS\n- Cadastrar, listar e atualizar\n- Selecionar tutor e pet",
+					"fill": "#f8eed3",
+					"stroke": "#f29202",
+					"x": 320,
+					"y": 860
+				},
+				{
+					"id": "smx9be06893lv",
+					"kind": "decision",
+					"w": 210,
+					"h": 120,
+					"text": "Validar vinculo entre tutor e pet",
+					"fill": "#FFF6DB",
+					"stroke": "#B7791F",
+					"x": 85,
+					"y": 980
+				},
+				{
+					"id": "smx9bfqtcm2q1",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Impedir a operação e mostrar orientação",
+					"fill": "#FFF5F5",
+					"stroke": "#C53030",
+					"x": 610,
+					"y": 1005
+				},
+				{
+					"id": "smx9blq8tvtay",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Salvar / Atualizar no banco e atualizar a listagem",
+					"fill": "#E3F6E8",
+					"stroke": "#2F855A",
+					"x": 120,
+					"y": 1190
+				},
+				{
+					"id": "smx9bmtmqnurx",
+					"kind": "decision",
+					"w": 170,
+					"h": 110,
+					"text": "Acessar outra funionalidade?",
+					"fill": "#FFF6DB",
+					"stroke": "#B7791F",
+					"x": -610,
+					"y": 1180
+				},
+				{
+					"id": "smx9boogmzlke",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "- Selecionar Sair\n- Encerrar sessão",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": -600,
+					"y": 1370
+				},
+				{
+					"id": "smx9bpnr4r42f",
+					"kind": "terminal",
+					"w": 140,
+					"h": 50,
+					"text": "Fim",
+					"fill": "#E3F6E8",
+					"stroke": "#2F855A",
+					"x": -340,
+					"y": 1380
+				}
+			],
+			"links": [
+				{
+					"id": "lmx9awiv3en7t",
+					"from": "smx9atunk2vpg",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9atzdd23g5",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9axul1vuto",
+					"from": "smx9atzdd23g5",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9axpud4s9o",
+					"toSide": "auto",
+					"text": ""
+				},
+				{
+					"id": "lmx9aylczvnpu",
+					"from": "smx9axpud4s9o",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9ayhffcr8j",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9b1m0ds35n",
+					"from": "smx9ayhffcr8j",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9az901tq4r",
+					"toSide": "auto",
+					"text": "Não"
+				},
+				{
+					"id": "lmx9b3ovhhvpt",
+					"from": "smx9ayhffcr8j",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9b2x4rzclf",
+					"toSide": "auto",
+					"text": "Sim"
+				},
+				{
+					"id": "lmx9b537sbekc",
+					"from": "smx9b2x4rzclf",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9b4bke5enp",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9b76jxt5jx",
+					"from": "smx9b4bke5enp",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9b5o4nrr6f",
+					"toSide": "auto",
+					"text": "PETS"
+				},
+				{
+					"id": "lmx9b94yzi97n",
+					"from": "smx9b4bke5enp",
+					"fromSide": "left",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9b7kbvs49w",
+					"toSide": "auto",
+					"text": "TUTORES"
+				},
+				{
+					"id": "lmx9bcyyjq3zf",
+					"from": "smx9b4bke5enp",
+					"fromSide": "right",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9b9krdhn01",
+					"toSide": "auto",
+					"text": "AGENDAMENTOS"
+				},
+				{
+					"id": "lmx9bfbhcb8uj",
+					"from": "smx9b5o4nrr6f",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9be06893lv",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9bhuedw8py",
+					"from": "smx9b9krdhn01",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9be06893lv",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9bi7lt6bux",
+					"from": "smx9be06893lv",
+					"fromSide": "right",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9bfqtcm2q1",
+					"toSide": "auto",
+					"text": "Não"
+				},
+				{
+					"id": "lmx9bjkpcb6yv",
+					"from": "smx9bfqtcm2q1",
+					"fromSide": "right",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9b4bke5enp",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9bmdcuwd7t",
+					"from": "smx9be06893lv",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9blq8tvtay",
+					"toSide": "auto",
+					"text": "Sim"
+				},
+				{
+					"id": "lmx9bnde5d8jq",
+					"from": "smx9blq8tvtay",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9bmtmqnurx",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9bnlswieag",
+					"from": "smx9bmtmqnurx",
+					"fromSide": "left",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9b4bke5enp",
+					"toSide": "auto",
+					"text": "Sim"
+				},
+				{
+					"id": "lmx9bpt47s2cx",
+					"from": "smx9bmtmqnurx",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9boogmzlke",
+					"toSide": "auto",
+					"text": "Não"
+				},
+				{
+					"id": "lmx9bq15y63zu",
+					"from": "smx9boogmzlke",
+					"fromSide": "right",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9bpnr4r42f",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9czn7egqze",
+					"from": "smx9az901tq4r",
+					"fromSide": "top",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9axpud4s9o",
+					"toSide": "auto"
+				}
+			]
+		},
+		{
+			"id": "pmx9cv57m1gge",
+			"name": "Diagrama",
+			"shapes": [
+				{
+					"id": "smx9cwje7y40h",
+					"kind": "table",
+					"w": 220,
+					"title": "Veterinário",
+					"rows": "id_veterinario INT PK\nusername VARCHAR(50)\nsenha_hash VARCHAR(250)\nativo INTEGER\ncriado_em DATETIME",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": -1050,
+					"y": -420
+				},
+				{
+					"id": "smx9dtxajlcyb",
+					"kind": "table",
+					"w": 250,
+					"title": "TUTORES",
+					"rows": "id_tutores INT PK\nnome VARCHAR(100)\nemail VARCHAR(150)\ntelefone VARCHAR(20)\nendereco VARCHAR(250)\ncpf_criptografado   VARCHAR(254)\ncriado_em DATETIME",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": -1000,
+					"y": 20
+				},
+				{
+					"id": "smx9e4vw1g3fs",
+					"kind": "table",
+					"w": 220,
+					"title": "PETS",
+					"rows": "id_pets INT PK\nnome VARCHAR(80)\nespecie VARCHAR(50)\nraca VARCHAR(60)\ndata_nascimento DATE\nid_tutores INT FK\ncriado_em DATETIME",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": -530,
+					"y": -520
+				},
+				{
+					"id": "smx9e82tpa53t",
+					"kind": "table",
+					"w": 220,
+					"title": "AGENDAMENTOS",
+					"rows": "id_agendamentos INT PK\ndata_agendamento DATE\nhorario TIME\ndescricao VARCHAR(254)\nstatus VARCHAR(30)\nid_veterinario INT FK\nid_pets INT FK\ncriado_em DATETIME",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": -340,
+					"y": -50
+				}
+			],
+			"links": [
+				{
+					"id": "lmx9ebejig6oj",
+					"from": "smx9e4vw1g3fs",
+					"fromSide": "bottom",
+					"start": "one",
+					"end": "many",
+					"dash": false,
+					"to": "smx9dtxajlcyb",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9eegh9bpg7",
+					"from": "smx9e4vw1g3fs",
+					"fromSide": "right",
+					"start": "one",
+					"end": "zeroOne",
+					"dash": false,
+					"to": "smx9e82tpa53t",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9eobm4pvq5",
+					"from": "smx9cwje7y40h",
+					"fromSide": "right",
+					"start": "one",
+					"end": "zeroOne",
+					"dash": false,
+					"to": "smx9e82tpa53t",
+					"toSide": "auto"
+				}
+			]
+		}
+	]
+}
